@@ -1,5 +1,122 @@
 <!DOCTYPE html>
 <html>
+
+ <body>
+    <ul class="lights">
+  <li></li><li></li><li></li><li></li><li></li><li></li>
+  <li></li><li></li><li></li><li></li><li></li><li></li>
+</ul>
+
+<div class="snow-container" id="snow"></div>
+
+<script>
+  const snowContainer = document.getElementById("snow");
+  const flakeCount = 45;
+
+  for (let i = 0; i < flakeCount; i++) {
+    const flake = document.createElement("span");
+    flake.className = "snowflake";
+    flake.textContent = "❄";
+
+    flake.style.left = Math.random() * 100 + "vw";
+    flake.style.fontSize = Math.random() * 12 + 8 + "px";
+    flake.style.opacity = Math.random() * 0.7 + 0.3;
+    flake.style.animationDuration = Math.random() * 5 + 4 + "s";
+    flake.style.animationDelay = Math.random() * 5 + "s";
+
+    snowContainer.appendChild(flake);
+  }
+</script>
+
+  </body>
+  <head>
+    <style>
+      .lights {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  margin: 0;
+  padding: 16px 10px;
+  border-top: 3px solid #2b2b2b;
+  background: transparent;
+}
+
+.lights li {
+  width: 14px;
+  height: 24px;
+  border-radius: 50%;
+  margin-top: 6px;
+  animation: blink 1.4s infinite alternate;
+}
+
+.lights li:nth-child(4n+1) {
+  background: #ff3b30;
+  --glow: rgba(255, 59, 48, 0.9);
+}
+
+.lights li:nth-child(4n+2) {
+  background: #34c759;
+  --glow: rgba(52, 199, 89, 0.9);
+  animation-delay: 0.35s;
+}
+
+.lights li:nth-child(4n+3) {
+  background: #ffcc00;
+  --glow: rgba(255, 204, 0, 0.9);
+  animation-delay: 0.7s;
+}
+
+.lights li:nth-child(4n) {
+  background: #007aff;
+  --glow: rgba(0, 122, 255, 0.9);
+  animation-delay: 1.05s;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0.45;
+    box-shadow: 0 0 4px var(--glow);
+  }
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 16px var(--glow), 0 0 28px var(--glow);
+  }
+}
+
+    </style>
+  </head>
+
+  <style>
+    .snow-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: #ffffff;
+  user-select: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh) translateX(0);
+  }
+  100% {
+    transform: translateY(110vh) translateX(25px);
+  }
+}
+
+  </style>
+
     <body>
         <title>The X-Mas-Space Credits</title>
         <h1 style="text-align: center;" style="text-decoration: solid;" style="text-decoration: underline;" style="text-decoration: wavy;">
@@ -8,7 +125,7 @@
         <h2 style="text-align: center;" style="text-decoration: solid;" style="text-decoration: underline;" style="text-decoration: wavy;">
             MUSIC
         </h2>
-        <p style="text-align: center;" style="text-decoration: solid;">Windows96, Danny & The Dreamers, The Caretaker, and nohpets/stephon.</p>
+        <p style="text-align: center;" style="text-decoration: solid;">Windows96, Danny & The Dreamers, The Caretaker, and nohpetS.</p>
          <h2 style="text-align: center;" style="text-decoration: solid;" style="text-decoration: underline;" style="text-decoration: wavy;">
             SOUNDS
         </h2>
@@ -17,9 +134,10 @@
          <h2 style="text-align: center;" style="text-decoration: solid;" style="text-decoration: underline;" style="text-decoration: wavy;">
             MUSIC USED
          </h2>
-         <p>Liminal0y1bg554 - Windows96</p>
+         <p>Liminal0y1bg554 - Windows96 (UNUSED FOR NOW DUE TO THE CHRISTMAN UPDATE)</p>
          <p>NDE (Reprise Version) - Windows96</p>
          <p>D4-Denial unraveling - The Caretaker</p>
+         <p>Hoof Hearted - nohpetS</p>
                  <p>That's currently it.</p>
     </body>
     <style> 

@@ -35,4 +35,100 @@ your browser cant play the music lil bro
   }, { once: true });
 </script>
 
+<style> 
+body {
+  background-image: url('SubPlaceBackground.png');
+  background-repeat: no-repeat;
+  background-posotion: center;
+  background-size: cover;
+  background-attachment:fixed;
+}
+</style>
+
+<p>the yt button doesnt work btw</p>
+<audio id="bg-music" loop>
+<source src="HoofHearted.mp3" type="audio/mpeg">
+your browser cant play the music lil bro
+</audio>
+
+<script>
+  document.addEventListener('click', function() {
+    const music = document.getElementById('bg-music');
+    music.play();
+  }, { once: true });
+</script>
+
+<style>
+  .clean-table {
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    color: #000000;
+    background-color: linear-gradiant(to right, #3333FF, #1D1D9B, #05052E);
+    border: 1px solid #ffffff;
+  }
+
+  .clean-table th, 
+  .clean-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #ffffff;
+  }
+
+  .clean-table th {
+    background-color: linear-gradiant(to right, #3333FF, #1D1D9B, #05052E);
+    color: #000000;
+  }
+
+  .table-btn {
+    padding: 8px 16px;
+    background-color: linear-gradiant(to right, #3333FF, #1D1D9B, #05052E);
+    color: #000000;
+    border: 1px solid #607aff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+  }
+
+  .table-btn:hover {
+    background-color: #000000;
+    color: white;
+  }
+</style>
+
+<table class="clean-table">
+  <thead>
+    <tr>
+      <th>SUBJECT</th>
+      <th>CLASS</th>
+      <th>FILE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>FIA</td>
+      <td>CLASS: HUMAN</td>
+      <td><button class="table-btn" onclick="alert('UNAUTHORIZED.')">OPEN...</button></td>
+    </tr>
+    <tr>
+      <td>████</td>
+      <td>CLASS: UNKNOWN. PERSUMERABLY DEAD.</td>
+      <td><a href="STARSFILE.HTML" target="_blank"><button class="table-btn">OPEN...</button></a></td>
+    </tr>
+    <tr>
+      <td>SKY</td>
+      <td>CLASS: HUMAN</td>
+      <td><button class="table-btn" onclick="alert('FILE DOES NOT EXIST.')">OPEN...</button></td>
+    </tr>
+    <tr>
+      <td>ROSES</td>
+      <td>CLASS: HUMAN</td>
+      <td><button class="table-btn" onclick="alert('FILE DOES NOT EXIST.')">OPEN...</button></td>
+    </tr>
+  </tbody>
+</table>
+
 </html>
