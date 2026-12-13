@@ -1,0 +1,126 @@
+.now-playing {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 10;
+  width: min(340px, calc(100vw - 28px));
+  box-sizing: border-box;
+  padding: 3px;
+  color: #222;
+  background: #ece9d8;
+  border: 1px solid #003c74;
+  border-radius: 7px 7px 2px 2px;
+  box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.38);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.now-playing.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.xp-titlebar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 4px 0 7px;
+  color: #fff;
+  background: linear-gradient(180deg, #287be5 0%, #1765cf 48%, #0750b5 49%, #3b8df3 100%);
+  border-radius: 5px 5px 0 0;
+  font: bold 13px/1 Tahoma, "Trebuchet MS", sans-serif;
+  text-shadow: 1px 1px #16498d;
+}
+
+.xp-app-icon {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(145deg, #60c6ff, #1261c4);
+  border: 1px solid #d5e9ff;
+  border-radius: 3px;
+  font: bold 14px/1 Georgia, serif;
+}
+
+.xp-title {
+  overflow: hidden;
+  flex: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xp-close {
+  display: grid;
+  width: 21px;
+  height: 21px;
+  padding: 0;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(180deg, #f8a18e, #e0442d 52%, #bf2118);
+  border: 1px solid #fff;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px #8c1d16;
+  cursor: pointer;
+  font: bold 15px/1 Arial, sans-serif;
+  text-shadow: 1px 1px #8c1d16;
+}
+
+.xp-close:hover {
+  background: linear-gradient(180deg, #ffbdab, #f04e34 52%, #cf291e);
+}
+
+.xp-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 10px 12px;
+}
+
+.xp-music-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  color: #0750b5;
+  background: linear-gradient(145deg, #fff, #d8eaff);
+  border: 1px solid #7e9db9;
+  box-shadow: inset 1px 1px #fff;
+  font: 28px/1 Georgia, serif;
+}
+
+.now-playing-copy {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  font-family: Tahoma, "Trebuchet MS", sans-serif;
+}
+
+.now-playing-label {
+  color: #555;
+  font-size: 11px;
+}
+
+.track-name {
+  overflow: hidden;
+  color: #111;
+  font-size: 13px;
+  font-weight: bold;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .now-playing { right: 14px; bottom: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .now-playing { transition: none; }
+}

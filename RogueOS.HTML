@@ -9,12 +9,7 @@
 your browser cant play the music lil bro
 </audio>
 
-<script>
-  document.addEventListener('click', function() {
-    const music = document.getElementById('bg-music');
-    music.play();
-  }, { once: true });
-</script>
+<script src="now-playing.js"></script>
 
 <head>
     <style>
@@ -24,10 +19,22 @@ your browser cant play the music lil bro
             font-size: 4rem;
 
         }
+
+        .logo-heading {
+            text-align: center;
+            margin: 0.4em 0;
+        }
+
+        .logo-img {
+            display: inline-block;
+            width: 520px;
+            max-width: 90%;
+            height: auto;
+        }
     </style>
 </head>
 <body>
-    <h1 style="text-align: center;" class="glow-heading">rogueOS</h1>
+    <h1 class="logo-heading"><img src="RogueOSHeader.png" alt="rogueOS" class="logo-img"></h1>
 </body>
 
 <h2>Current status: Developing</h2>
